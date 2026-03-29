@@ -1,0 +1,16 @@
+Metric,Value,Unit
+Total_Packets,508163.0,packets
+Total_Bytes,389295545.0,bytes
+Total_Time,5933.8511128,seconds
+Overall_Throughput,524847.0682525143,bps
+Overall_Throughput_Mbps,0.5248470682525144,Mbps
+Retransmission_Count,36394.0,packets
+Duplicate_ACK_Count,56070.0,packets
+Retransmission_Rate,0.07161875225075419,ratio
+Data_Bytes,226942830.0,bytes
+Overhead_Bytes,162352715.0,bytes
+Efficiency,0.5829576857860009,ratio
+Efficiency_Percent,58.2957685786001,%
+Unique_Flows,2058.0,flows
+Peak_Throughput,5143520000000000.0,bps
+Peak_Throughput_Mbps,5143520000.0,Mbps

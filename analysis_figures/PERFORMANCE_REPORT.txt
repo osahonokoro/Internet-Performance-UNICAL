@@ -1,0 +1,39 @@
+======================================================================
+WIRELESS NETWORK PERFORMANCE ANALYSIS REPORT
+======================================================================
+
+KEY PERFORMANCE METRICS:
+----------------------------------------
+  • Overall Throughput: 0.52 Mbps
+  • Network Efficiency: 58.30 %
+  • Retransmission Rate: 7.16 %
+  • Total Packets Processed: 508163.00 packets
+  • Capture Duration: 5933.85 seconds
+  • Unique Flows: 2058.00 flows
+  • Peak Throughput: 5143520000.00 Mbps
+
+LATENCY METRICS:
+----------------------------------------
+  • Average_RTT: 204.211932 seconds (204211.93 ms)
+  • Min_RTT: 0.000006 seconds (0.01 ms)
+  • Max_RTT: 5249.272457 seconds (5249272.46 ms)
+  • RTT_StdDev: 661.337705 seconds (661337.705 ms)
+
+COLLISION STATISTICS:
+----------------------------------------
+  • Average Potential Collision Probability: 5.78%
+  • Average Actual Collision Probability: 20.62%
+  • Total Potential Collisions: 37057
+  • Total Actual Collisions: 92464
+
+KEY FINDINGS & CONCLUSIONS:
+----------------------------------------
+  • Low network throughput detected (<10 Mbps) - suggests potential congestion
+  • Low protocol efficiency - significant overhead from retransmissions/headers
+  • High retransmission rate - indicates packet loss/collision issues
+  • High collision probability - CSMA/CA may need tuning
+
+======================================================================
+Analysis completed successfully!
+All figures saved to: C:\Users\user\Desktop\Backup_Otala\Osahon\Project 2026\Uguru Felix\analysis_figures
+======================================================================

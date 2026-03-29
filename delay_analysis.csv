@@ -1,0 +1,6 @@
+Metric,Value,Unit
+Average_RTT,204.2119320097836,seconds
+Min_RTT,5.600000008598727e-06,seconds
+Max_RTT,5249.2724567000005,seconds
+RTT_StdDev,661.337705308791,seconds
+Total_Request_Response_Pairs,8964.0,count
