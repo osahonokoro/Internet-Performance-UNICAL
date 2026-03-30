@@ -68,7 +68,7 @@ If you use this work, please cite:
 
 \\\ibtex
 @misc{uguru2024internet,
-  author = {Uguru, Felix},
+  author = { {Okoro, Osahon},
   title = {Internet Performance in High-Density University Environments of Developing Countries},
   year = {2024},
   publisher = {GitHub},
